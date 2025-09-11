@@ -35,33 +35,16 @@ The Tableau dashboard is designed to:
 - Created calculated fields such as **Performance Category** to categorize excellence beyond medal type.
 
 ### Step 2: Dashboard Development
-- **Country-Wise Medal Distribution** → Bar charts/maps ranking nations by medal counts.
-- **Athlete Performance Density** → Treemaps and tables highlighting repeat medalists.
-- **Temporal Gender Analysis** → Dual-line charts showing male vs. female participation trends.
-- **Sport-Specific Trends** → Stacked bar charts showing medal counts by sport.
-
----
-
-## 📊 Key Insights
-- **Country Dominance**: USA holds the highest overall medal count; sharp growth for China and Australia post-1990.
-- **Athlete Excellence**: Icons like Larisa Latynina, Michael Phelps, and Usain Bolt exemplify sustained dominance.
-- **Gender Dynamics**: Women’s participation grew dramatically post-1992, reaching near parity in several sports.
-- **Sport Dominance**: Athletics, Aquatics, and Gymnastics contribute the majority of medals.
-
----
-
-## 💡 Strategic Recommendations
-- **Investment Strategy**: Countries should prioritize training in **high-yield sports** (e.g., swimming, athletics).
-- **Gender Equity Roadmap**: Continue enforcing **gender participation quotas** and promoting women’s events globally.
-- **Talent Identification**: Use predictive models based on repeat performer trends for early scouting.
-- **Sporting Evolution Monitoring**: Track newly added sports separately to anticipate disruption to legacy medal trends.
+- **Country-Wise Medal Distribution** → Bar chart ranking nations by medal counts.
+- **Athlete Performance Density** → Table highlighting repeat medalists.
+- **Temporal Gender Analysis** → Dual-line chart showing male vs. female participation trends.
+- **Sport-Specific Trends** → Stacked bar chart showing medal counts by sport.
 
 ---
 
 ## 🧰 Tools & Technologies Used
 - **Tableau** – Dashboard creation & visualization.
-- **Excel/CSV** – Data preprocessing & storage.
-- **Java + DSA (PwSkills)** – Data structuring and modeling support.
+- **Excel** – Data preprocessing & storage.
 
 ---
 
@@ -71,10 +54,3 @@ The project delivers a **comprehensive Olympic Medal Trends Dashboard**, enablin
 - Support **data-driven funding decisions**.
 - Promote **gender equity in sports**.
 - Strengthen **talent scouting and training strategies**.
-
----
-
-## 👨‍💻 Author
-Developed as part of a **PwSkills Java + DSA project** to demonstrate **sports data analytics and visualization** using Tableau.
-
----
